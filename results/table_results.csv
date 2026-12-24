@@ -1,0 +1,5 @@
+period,role,speeches,chunks,attack_pct,attack_lo,attack_hi,interr_per_1000w,interr_lo,interr_hi
+2011-13 (UPA govt),government,934,5148,1.57,1.08,2.07,2.93,2.4,3.53
+2011-13 (UPA govt),opposition,1616,9458,2.79,2.37,3.26,2.59,2.3,2.87
+2018 (NDA govt),government,357,1653,1.51,0.67,2.49,6.47,4.87,8.24
+2018 (NDA govt),opposition,293,1762,2.55,1.61,3.66,3.98,2.88,5.39

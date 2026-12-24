@@ -1,0 +1,5 @@
+year,role,speeches,passages,attack_pct,attack_lo,attack_hi,mean_attack_score,mas_lo,mas_hi,interr_per_1000w,interr_lo,interr_hi
+2013 (UPA govt),government,128,723,2.49,1.21,4.17,2.33,1.15,3.74,5.47,3.61,7.7
+2013 (UPA govt),opposition,409,2126,3.1,2.15,4.16,3.81,2.95,4.83,4.07,3.27,5.02
+2018 (NDA govt),government,357,1653,1.51,0.69,2.45,1.8,1.1,2.66,6.47,4.96,8.19
+2018 (NDA govt),opposition,293,1762,2.55,1.62,3.73,2.9,1.9,3.97,3.98,2.91,5.33

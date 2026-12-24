@@ -1,0 +1,5 @@
+party,period,role,speeches,attack_pct,lo,hi
+INC,2011-13 (UPA govt),government,774,1.34,0.82,1.88
+INC,2018 (NDA govt),opposition,68,3.3,0.99,6.67
+BJP,2011-13 (UPA govt),opposition,549,2.49,1.88,3.1
+BJP,2018 (NDA govt),government,290,1.27,0.35,2.35
